@@ -1,0 +1,1 @@
+### [Genius API Setup](https://github.com/AlexChristensen/simpleRgenius/wiki/Genius-API-Setup)
